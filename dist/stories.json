@@ -1,28 +1,30 @@
 [
   {
-    "id": "qr-omni",
-    "source": 4,
-    "category": "OCB OMNI",
-    "title": "Một mã QR. Đúng Sales code.",
-    "subtitle": "Công cụ tạo QR mở thẻ trên OCB OMNI",
-    "tag": "Công cụ bán hàng",
+    "id": "an-tam",
+    "source": 0,
+    "category": "Tiền gửi & Bảo hiểm",
+    "title": "An Tâm Tích Lũy: xem bảng gói trước khi tư vấn.",
+    "subtitle": "Bản tin gói tiền gửi & bảo hiểm",
+    "tag": "Tham khảo sản phẩm",
     "bullets": [
-      "QR điều hướng vào luồng mở thẻ và ghi nhận Sales code CBBH.",
-      "Sau khi cài đặt hoặc cập nhật OMNI, khách hàng cần quét lại QR.",
-      "Khách hàng cần hoàn tất đăng ký; nếu thoát giữa chừng, quét lại QR hoặc nhập mã thủ công."
+      "Ấn phẩm giới thiệu các gói bảo hiểm An Tâm Tích Lũy.",
+      "Bảng gói phân theo kỳ hạn và số tiền gửi, kèm mức phí bảo hiểm.",
+      "Mở bản đầy đủ để đối chiếu từng gói trước khi trao đổi với khách hàng."
     ],
-    "note": "Nhờ khách hàng chụp màn hình thông tin người giới thiệu để kiểm tra Sales code.",
-    "status": "Tài liệu triển khai",
+    "note": "Nguồn còn ô “TITLE” và nội dung trống. Chưa có ngày hết hạn rõ ràng; cần xác nhận bản duyệt trước khi tư vấn.",
+    "status": "Cần rà soát nội dung",
     "pages": 1,
-    "script": "Anh/chị có thể quét mã QR em gửi để mở thẻ trên OCB OMNI. Nếu cần cài đặt hoặc cập nhật ứng dụng, anh/chị vui lòng quét lại mã sau khi hoàn tất và tiếp tục đến bước đăng ký thành công.",
-    "url": "https://drive.google.com/file/d/10eyt6kQrPRB4kNq-4kQ_PUD24W1Nj2TY/view?usp=drivesdk",
+    "script": null,
+    "url": "https://drive.google.com/file/d/1O-OjpWRppCVkWrtyiXUarBmM_uxQ-onb/view?usp=drivesdk",
     "images": [
-      "assets/4-0.webp"
+      "assets/0-0.webp"
     ],
-    "pdf": "assets/qr-omni.pdf",
+    "pdf": "assets/an-tam.pdf",
     "zoomImages": [
-      "assets/4-0-zoom.webp"
-    ]
+      "assets/0-0-zoom.webp"
+    ],
+    "driveId": "1O-OjpWRppCVkWrtyiXUarBmM_uxQ-onb",
+    "modifiedTime": "2026-12-30T08:58:14.162Z"
   },
   {
     "id": "lead",
@@ -47,7 +49,9 @@
     "pdf": "assets/lead.pdf",
     "zoomImages": [
       "assets/1-0-zoom.webp"
-    ]
+    ],
+    "driveId": "14F85xYux7hHbgYliN-Lf6UatYJo2oJOh",
+    "modifiedTime": "2026-12-30T08:57:52.035Z"
   },
   {
     "id": "world",
@@ -74,7 +78,9 @@
     "zoomImages": [
       "assets/2-0-zoom.webp",
       "assets/2-1-zoom.webp"
-    ]
+    ],
+    "driveId": "15kx3g3Q06rCqZfZGUrVlZScjjs0_4SA7",
+    "modifiedTime": "2026-12-30T08:57:27.031Z"
   },
   {
     "id": "card-lookup",
@@ -99,31 +105,35 @@
     "pdf": "assets/card-lookup.pdf",
     "zoomImages": [
       "assets/3-0-zoom.webp"
-    ]
+    ],
+    "driveId": "1aotiuSrD4-ah9nZAdMMkIgOmSKDMS0Ki",
+    "modifiedTime": "2026-12-30T08:57:04.027Z"
   },
   {
-    "id": "an-tam",
-    "source": 0,
-    "category": "Tiền gửi & Bảo hiểm",
-    "title": "An Tâm Tích Lũy: xem bảng gói trước khi tư vấn.",
-    "subtitle": "Bản tin gói tiền gửi & bảo hiểm",
-    "tag": "Tham khảo sản phẩm",
+    "id": "qr-omni",
+    "source": 4,
+    "category": "OCB OMNI",
+    "title": "Một mã QR. Đúng Sales code.",
+    "subtitle": "Công cụ tạo QR mở thẻ trên OCB OMNI",
+    "tag": "Công cụ bán hàng",
     "bullets": [
-      "Ấn phẩm giới thiệu các gói bảo hiểm An Tâm Tích Lũy.",
-      "Bảng gói phân theo kỳ hạn và số tiền gửi, kèm mức phí bảo hiểm.",
-      "Mở bản đầy đủ để đối chiếu từng gói trước khi trao đổi với khách hàng."
+      "QR điều hướng vào luồng mở thẻ và ghi nhận Sales code CBBH.",
+      "Sau khi cài đặt hoặc cập nhật OMNI, khách hàng cần quét lại QR.",
+      "Khách hàng cần hoàn tất đăng ký; nếu thoát giữa chừng, quét lại QR hoặc nhập mã thủ công."
     ],
-    "note": "Nguồn còn ô “TITLE” và nội dung trống. Chưa có ngày hết hạn rõ ràng; cần xác nhận bản duyệt trước khi tư vấn.",
-    "status": "Cần rà soát nội dung",
+    "note": "Nhờ khách hàng chụp màn hình thông tin người giới thiệu để kiểm tra Sales code.",
+    "status": "Tài liệu triển khai",
     "pages": 1,
-    "script": null,
-    "url": "https://drive.google.com/file/d/1O-OjpWRppCVkWrtyiXUarBmM_uxQ-onb/view?usp=drivesdk",
+    "script": "Anh/chị có thể quét mã QR em gửi để mở thẻ trên OCB OMNI. Nếu cần cài đặt hoặc cập nhật ứng dụng, anh/chị vui lòng quét lại mã sau khi hoàn tất và tiếp tục đến bước đăng ký thành công.",
+    "url": "https://drive.google.com/file/d/10eyt6kQrPRB4kNq-4kQ_PUD24W1Nj2TY/view?usp=drivesdk",
     "images": [
-      "assets/0-0.webp"
+      "assets/4-0.webp"
     ],
-    "pdf": "assets/an-tam.pdf",
+    "pdf": "assets/qr-omni.pdf",
     "zoomImages": [
-      "assets/0-0-zoom.webp"
-    ]
+      "assets/4-0-zoom.webp"
+    ],
+    "driveId": "10eyt6kQrPRB4kNq-4kQ_PUD24W1Nj2TY",
+    "modifiedTime": "2026-12-30T08:56:40.990Z"
   }
 ]

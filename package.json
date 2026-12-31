@@ -1,0 +1,1 @@
+{"name":"ocb-quick-feed","version":"3.0.0","private":true,"scripts":{"dev":"python scripts/preview.py","build":"python scripts/build-worker.py","test":"node --input-type=module --check < dist/server/index.js && node --check dist/app.js"}}

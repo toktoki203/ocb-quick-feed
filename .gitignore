@@ -1,1 +1,7 @@
 /sources/
+
+dist/server/
+dist/.openai/
+.sync-work/
+
+__pycache__/
