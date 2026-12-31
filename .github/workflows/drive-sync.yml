@@ -1,0 +1,65 @@
+name: OCB Drive snapshot
+
+on:
+  schedule:
+    # Vietnam UTC+7: 17:01 UTC = 00:01 the next local day.
+    - cron: '1 17 * * *'
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Commit verified new/changed publications (unchecked = dry run)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ocb-drive-snapshot
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    # Guard: no background fetch until the repository owner expressly enables it.
+    # GitHub must keep the repo private; manual dispatch does not enable the schedule.
+    if: ${{ github.event.repository.private == true && (github.event_name == 'workflow_dispatch' || vars.DRIVE_SYNC_ENABLED == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: sync/requirements.txt
+      - name: Install read-only Drive and image dependencies
+        run: pip install -r sync/requirements.txt
+      - name: Read authorized Drive and prepare snapshot
+        env:
+          GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON }}
+          APPLY: ${{ github.event_name == 'schedule' || inputs.apply == true }}
+        run: |
+          set -euo pipefail
+          if [ "$APPLY" = "true" ]; then
+            python scripts/github_drive_sync.py --apply
+          else
+            python scripts/github_drive_sync.py
+          fi
+      - name: Commit only verified changed catalog and assets
+        if: ${{ github.event_name == 'schedule' || inputs.apply == true }}
+        run: |
+          set -euo pipefail
+          git add -- dist/stories.json dist/assets
+          if [ -f sync/state.json ]; then git add -- sync/state.json; fi
+          if git diff --cached --quiet; then
+            echo "No content changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync OCB Drive bulletin snapshot"
+          # No force push. A concurrent edit leaves the remote snapshot intact.
+          git push origin HEAD:main
