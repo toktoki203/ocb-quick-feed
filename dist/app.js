@@ -4,11 +4,35 @@ const icon=n=>`<svg aria-hidden="true"><use href="#${n}"/></svg>`;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const storage={get(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch{return[]}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 const saved=new Set(storage.get('ocb-saved-v1')), read=new Set(storage.get('ocb-read-v1')), pageMemory=new Map();
+const THEME_KEY='ocb-theme-v1';
 const feed=$('#feed');
 let stories=[], visible=[], current=null, activeArticle=null, filter='Tất cả', savedOnly=false;
 let dragging=false, suppressClickUntil=0, syncMeta=null;
 let menuSaved=false, menuUnread=false, unreadOnly=false, menuFilter='Tất cả', settleTimer, raf=0, resizeTimer, viewerStory=null, viewerPage=0, zoom=1, zoomRequest=0;
 const motion=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+function getTheme(){
+  const currentTheme=document.documentElement.dataset.theme;
+  if(currentTheme==='light'||currentTheme==='dark')return currentTheme;
+  try{return localStorage.getItem(THEME_KEY)==='light'?'light':'dark'}catch{return'dark'}
+}
+function applyTheme(mode,notify=false){
+  const theme=mode==='light'?'light':'dark';
+  document.documentElement.dataset.theme=theme;
+  try{localStorage.setItem(THEME_KEY,theme)}catch{}
+  const meta=$('meta[name="theme-color"]');
+  if(meta)meta.setAttribute('content',theme==='light'?'#007b4b':'#071813');
+  const btn=$('#themeToggle');
+  if(btn){
+    const isLight=theme==='light';
+    btn.setAttribute('aria-pressed',String(isLight));
+    btn.setAttribute('aria-label',isLight?'Chuyển sang giao diện tối':'Chuyển sang giao diện sáng');
+    btn.title=isLight?'Chuyển sang giao diện tối':'Chuyển sang giao diện sáng';
+    const use=$('use',btn);
+    if(use)use.setAttribute('href',isLight?'#moon':'#sun');
+  }
+  if(notify)toast(theme==='light'?'Đã chuyển giao diện sáng':'Đã chuyển giao diện tối');
+}
+applyTheme(getTheme(),false);
 function toast(s){
   const d=$('dialog[open] .dialog-status');
   if(d){d.textContent=s;return}
@@ -175,6 +199,7 @@ document.addEventListener('click',async e=>{
   const s=stories.find(s=>s.id===(b.dataset.story||b.closest('.story')?.dataset.id))||current;
   switch(b.dataset.action){
     case'menu':showMenu();break;
+    case'theme':applyTheme(getTheme()==='light'?'dark':'light',true);break;
     case'all':case'saved':case'unread':
       if($('#menuDialog').open){menuSaved=b.dataset.action==='saved';menuUnread=b.dataset.action==='unread';menuFilter='Tất cả';renderMenu()}
       else{savedOnly=b.dataset.action==='saved';unreadOnly=b.dataset.action==='unread';filter='Tất cả';render()}break;

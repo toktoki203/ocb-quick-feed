@@ -1,0 +1,5 @@
+{
+  "name": "OCB Quick Feed",
+  "description": "Mobile-first editorial bulletin reader synced directly with the OCB Quick Feed GitHub snapshot and Google Drive source.",
+  "requestFramePermissions": []
+}
