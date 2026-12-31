@@ -1,0 +1,129 @@
+[
+  {
+    "id": "qr-omni",
+    "source": 4,
+    "category": "OCB OMNI",
+    "title": "Một mã QR. Đúng Sales code.",
+    "subtitle": "Công cụ tạo QR mở thẻ trên OCB OMNI",
+    "tag": "Công cụ bán hàng",
+    "bullets": [
+      "QR điều hướng vào luồng mở thẻ và ghi nhận Sales code CBBH.",
+      "Sau khi cài đặt hoặc cập nhật OMNI, khách hàng cần quét lại QR.",
+      "Khách hàng cần hoàn tất đăng ký; nếu thoát giữa chừng, quét lại QR hoặc nhập mã thủ công."
+    ],
+    "note": "Nhờ khách hàng chụp màn hình thông tin người giới thiệu để kiểm tra Sales code.",
+    "status": "Tài liệu triển khai",
+    "pages": 1,
+    "script": "Anh/chị có thể quét mã QR em gửi để mở thẻ trên OCB OMNI. Nếu cần cài đặt hoặc cập nhật ứng dụng, anh/chị vui lòng quét lại mã sau khi hoàn tất và tiếp tục đến bước đăng ký thành công.",
+    "url": "https://drive.google.com/file/d/10eyt6kQrPRB4kNq-4kQ_PUD24W1Nj2TY/view?usp=drivesdk",
+    "images": [
+      "assets/4-0.webp"
+    ],
+    "pdf": "assets/qr-omni.pdf",
+    "zoomImages": [
+      "assets/4-0-zoom.webp"
+    ]
+  },
+  {
+    "id": "lead",
+    "source": 1,
+    "category": "Kỹ năng bán hàng",
+    "title": "Đừng để lead chờ quá 24 giờ.",
+    "subtitle": "Cẩm nang khai thác khách hàng tiềm năng",
+    "tag": "Hướng dẫn thực hành",
+    "bullets": [
+      "Nhận diện nguồn lead Thẻ tín dụng, Bond, Bảo hiểm phi nhân thọ và FX.",
+      "Kiểm tra lead hằng ngày, liên hệ trong 24 giờ và tư vấn đúng nhu cầu.",
+      "Theo dõi kết quả chăm sóc để tối ưu chuyển đổi."
+    ],
+    "note": "Lead thẻ phê duyệt trước: thứ Tư hằng tuần qua Email/CRM, theo tài liệu nguồn.",
+    "status": "Hướng dẫn nội bộ",
+    "pages": 1,
+    "script": null,
+    "url": "https://drive.google.com/file/d/14F85xYux7hHbgYliN-Lf6UatYJo2oJOh/view?usp=drivesdk",
+    "images": [
+      "assets/1-0.webp"
+    ],
+    "pdf": "assets/lead.pdf",
+    "zoomImages": [
+      "assets/1-0-zoom.webp"
+    ]
+  },
+  {
+    "id": "world",
+    "source": 2,
+    "category": "Thẻ",
+    "title": "World 2in1: nắm đúng điều kiện hoàn tiền.",
+    "subtitle": "Cập nhật chương trình Mastercard World 2in1",
+    "tag": "Chính sách sản phẩm",
+    "bullets": [
+      "CT01: Ẩm thực & Fashion 10%; một số nhóm 5%, tối đa 500.000đ/nhóm/kỳ.",
+      "CT02: Gold/Diamond/Diamond Elite, chi tiêu hợp lệ từ 200 triệu đồng/kỳ nhận cashback 5 triệu đồng.",
+      "CT01 và CT02 không áp dụng đồng thời trong cùng kỳ xét thưởng."
+    ],
+    "note": "Tài liệu ghi áp dụng từ 09/11/2026 đến khi có thông báo mới. Kiểm tra thể lệ gốc trước khi tư vấn.",
+    "status": "Theo thông báo nguồn",
+    "pages": 2,
+    "script": "OCB Mastercard World 2in1 có chương trình hoàn tiền theo danh mục chi tiêu và chương trình dành cho khách hàng ưu tiên đáp ứng điều kiện. Em sẽ kiểm tra phân hạng, mức chi tiêu và thể lệ đang áp dụng để tư vấn phương án phù hợp cho anh/chị.",
+    "url": "https://drive.google.com/file/d/15kx3g3Q06rCqZfZGUrVlZScjjs0_4SA7/view?usp=drivesdk",
+    "images": [
+      "assets/2-0.webp",
+      "assets/2-1.webp"
+    ],
+    "pdf": "assets/world.pdf",
+    "zoomImages": [
+      "assets/2-0-zoom.webp",
+      "assets/2-1-zoom.webp"
+    ]
+  },
+  {
+    "id": "card-lookup",
+    "source": 3,
+    "category": "Thẻ",
+    "title": "Tra cứu thẻ, nhanh và đúng trạng thái.",
+    "subtitle": "Hướng dẫn tra cứu thông tin thẻ tín dụng",
+    "tag": "Nghiệp vụ tại đơn vị",
+    "bullets": [
+      "FO → Các dịch vụ khác → Nghiệp vụ thẻ → Danh sách thẻ; tìm bằng CIF/CCCD/STK.",
+      "Card OK: sẵn sàng sử dụng. Card Returned: khóa tạm thời. Card Closed: đã đóng.",
+      "Báo cáo tác động thẻ: ngày kích hoạt/hủy. Chi tiết thẻ: Branch Code và tổng dư nợ."
+    ],
+    "note": "Tổng dư nợ hiển thị trong hướng dẫn chưa bao gồm lãi dự thu.",
+    "status": "Hướng dẫn nội bộ",
+    "pages": 1,
+    "script": null,
+    "url": "https://drive.google.com/file/d/1aotiuSrD4-ah9nZAdMMkIgOmSKDMS0Ki/view?usp=drivesdk",
+    "images": [
+      "assets/3-0.webp"
+    ],
+    "pdf": "assets/card-lookup.pdf",
+    "zoomImages": [
+      "assets/3-0-zoom.webp"
+    ]
+  },
+  {
+    "id": "an-tam",
+    "source": 0,
+    "category": "Tiền gửi & Bảo hiểm",
+    "title": "An Tâm Tích Lũy: xem bảng gói trước khi tư vấn.",
+    "subtitle": "Bản tin gói tiền gửi & bảo hiểm",
+    "tag": "Tham khảo sản phẩm",
+    "bullets": [
+      "Ấn phẩm giới thiệu các gói bảo hiểm An Tâm Tích Lũy.",
+      "Bảng gói phân theo kỳ hạn và số tiền gửi, kèm mức phí bảo hiểm.",
+      "Mở bản đầy đủ để đối chiếu từng gói trước khi trao đổi với khách hàng."
+    ],
+    "note": "Nguồn còn ô “TITLE” và nội dung trống. Chưa có ngày hết hạn rõ ràng; cần xác nhận bản duyệt trước khi tư vấn.",
+    "status": "Cần rà soát nội dung",
+    "pages": 1,
+    "script": null,
+    "url": "https://drive.google.com/file/d/1O-OjpWRppCVkWrtyiXUarBmM_uxQ-onb/view?usp=drivesdk",
+    "images": [
+      "assets/0-0.webp"
+    ],
+    "pdf": "assets/an-tam.pdf",
+    "zoomImages": [
+      "assets/0-0-zoom.webp"
+    ]
+  }
+]
